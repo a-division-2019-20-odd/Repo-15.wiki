@@ -1,0 +1,1 @@
+## aim=to gather information about the existing solution to the paper bag making machines & components ud
