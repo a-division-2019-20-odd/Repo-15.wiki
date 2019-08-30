@@ -1,7 +1,7 @@
 
-we have gone through various DIY projects and  gathered usefull information regarding our need statement,   
-some of the websites we used are as follows   
+we have gone through various DIY projects and  gathered usefull information regarding our need statement; some of the websites we used are as follows   
 
+  
 
 
 1) www.electronicsfree.com
