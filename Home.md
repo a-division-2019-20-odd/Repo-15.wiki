@@ -1,5 +1,5 @@
 # **gathering pertinent information**
-## project-paper bag making machine
+## project:-paper bag making machine
 ### team info
 |name|usn|email id|phone no|
 |--------------|----------------|-------------------------|------------|
