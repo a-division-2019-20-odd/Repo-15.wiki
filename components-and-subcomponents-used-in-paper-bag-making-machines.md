@@ -14,6 +14,7 @@ pneumatic machine
 
 **Pulley**: It is a wheel ora axle or shaft that is designed to support movement and change of direction of a taut cable rope or belt along it’s circumference.
 
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/pulley.jpg?raw=true)
 **Paper folders**: These are the components or parts which are helpful to fold the paper according to the size that we adjust.
  
 **Conveyour belt**: It transports products either in a straight direction or through directional change and elevation. The purpose of belt is to provide controlled movement of the product.
