@@ -30,7 +30,7 @@ pneumatic machine
 
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/semi-automatic-paper-cutting-machine-500x500.jpg?raw=true)
 
-**pneumatic cylinder**:
+**pneumatic cylinder**:Pneumatic cylinder(s) (sometimes known as air cylinders) are mechanical devices which use the power of compressed gas to produce a force in a reciprocating linear motion. Like hydraulic cylinders, something forces a piston to move in the desired direction.
 
 
 
