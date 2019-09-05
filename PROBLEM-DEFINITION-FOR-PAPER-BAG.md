@@ -23,15 +23,15 @@
 |3.What should be the cost of the machine?|Cost should not exceed 3000 rs|***|***|yes|
 |4.Is the machine should easy to carry?|Yes,it should be easy to carry|yes|***|***|
 |5.At what rate the paper bags should produce?|It should produce 2 bags in 1 minute|***|***|yes|
-|6.What should be the power source supply to machine(electrical/battery)?|It should be electrical|yes|***|***|
+|6.What should be the power source supply to machine(electrical/battery)?|It should be electrical|***|yes|***|
 |7.How the user should be informed after completion of bags?|It should produce a beep sound|***|yes|***|
 |8.What should be dimension of the machine?|It should be 2.5^2^2 feet in L^b^h |***|***|yes|
 |9.How the input should be given to machine?|Through keypads|***|yes|***|
 |10.what should be the dimension of the paper bag?|It should be 10^10^2 cm in l^b^h|***|***|yes|
-|11.|||||
-|12.|||||
-|13.|||||
-|14.|||||
+|11.Should the machine have the sensor?|Yes, it should be|***|yes|***|
+|12.should the machine needs cutting and folding?|yes,it should be needed|***|yes|***|
+|13.what should be the shape of the bag?|it should be rectangular in shape|***|***|yes|
+|14.what should be the quality of the machine(metal/wood)|it should be metal|yes|***|***|
 
 |Observation and from Lit.Survey|requirements|
 |-----------------------------|---------|
