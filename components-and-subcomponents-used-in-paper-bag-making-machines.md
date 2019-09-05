@@ -20,8 +20,9 @@ pneumatic machine
  
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/paperfolder.jpg?raw=true)
 
-**Conveyour belt**: It transports products either in a straight direction or through directional change and elevation. The purpose of belt is to provide controlled movement of the product.
+**Conveyour belt**: It transports products from one place to other either in a straight direction or through directional change and elevation. The purpose of belt is to provide controlled movement of the product.
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/conveyer.jpg?raw=true)
+
 **Gluer Machine**: It is a machine in which it fixes the one part of paper to another part of the paper using glue automatically using systematically.
 
 **Cutting Machine**: A paper cutter also known as paper trimmer is designed to cut a large set of paper sheets of once with a straight edge.
