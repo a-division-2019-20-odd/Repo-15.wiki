@@ -17,9 +17,13 @@ there are numerous ways to make paper bags like by hand or with the help of mach
 as the name suggests these paper bag making machines are fully automatic and does not require  any  human attention
 
 the brief functioning of the machine can be summarized into 5-6 steps they are:-
+
 1)A roll of paper was loaded on a roller which would carry it continously to the folding mechanisms
+
 2)The paper would pass through the formed shape of the sheet where it would be folded
+
 3)Glue application would immediately take place after folding would be completed.
+
 4)The roll of paper after folding, gluing would pass through a mechanism which would cut the paper continuously with the help of blades
 
 
