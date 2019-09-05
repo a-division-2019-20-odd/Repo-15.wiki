@@ -24,6 +24,7 @@ pneumatic machine
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/conveyer.jpg?raw=true)
 
 **Gluer Machine**: It is a machine in which it fixes the one part of paper to another part of the paper using glue automatically using systematically.
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/gluer.jpg?raw=true)
 
 **Cutting Machine**: A paper cutter also known as paper trimmer is designed to cut a large set of paper sheets of once with a straight edge.
 
