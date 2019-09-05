@@ -29,4 +29,4 @@ the brief functioning of the machine can be summarized into 5 steps they are:-
 5). The end portion of the paper would be again glued, after which it would be pressed by the glued,after which it would be pressed by the rollers and eventually the paper bag would be formed
 
 
-**2)diy paper bag making machine **
+### 2)diy paper bag making machine 
