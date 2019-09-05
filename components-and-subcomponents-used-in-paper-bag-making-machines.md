@@ -9,7 +9,9 @@ pneumatic machine
 
 
 **Frames**: The frame is the main supporting structure upon which other components of this system were mounted.
- 
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-05%20at%208.30.03%20AM.jpeg?raw=true) 
+
+
 **Pulley**: It is a wheel ora axle or shaft that is designed to support movement and change of direction of a taut cable rope or belt along it’s circumference.
 
 **Paper folders**: These are the components or parts which are helpful to fold the paper according to the size that we adjust.
