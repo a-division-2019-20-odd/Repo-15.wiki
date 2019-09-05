@@ -29,3 +29,10 @@ pneumatic machine
 **Cutting Machine**: A paper cutter also known as paper trimmer is designed to cut a large set of paper sheets of once with a straight edge.
 
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/semi-automatic-paper-cutting-machine-500x500.jpg?raw=true)
+
+**pneumatic cylinder**:
+
+
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/pneumatic.jpeg?raw=true) 
