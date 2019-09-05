@@ -26,5 +26,7 @@ the brief functioning of the machine can be summarized into 5-6 steps they are:-
 
 4)The roll of paper after folding, gluing would pass through a mechanism which would cut the paper continuously with the help of blades
 
+5). The end portion of the paper would be again glued, after which it would be pressed by the glued,after which it would be pressed by the rollers and eventually the paper bag would be formed
+
 
 
