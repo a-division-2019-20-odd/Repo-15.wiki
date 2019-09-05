@@ -35,4 +35,7 @@ pneumatic machine
 
 
 
-![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/pneumatic.jpeg?raw=true) 
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/pneumatic.jpeg?raw=true)
+
+**dc motor**:it is a electrical device which converts electrical energy into rotatary mechanical  energy
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/dc.jpeg?raw=true) 
