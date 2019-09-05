@@ -2,4 +2,5 @@ Since the industrial revolution and innovation&invention of plastic; mankind has
 
 there are numerous ways to make paper bags like by hand or with the help of machines but due to the engineering marvelous and scientific advancements of the 20th&21st centuary ,they all morphed into fully automatic paper bag making machines which are efficient,small and less power consuming.
 
- so lets have a look at the various types of paper bag making machines 
+ we will just take a look at the brief history of the man behind modern paper bag making machines
+ margeret e.knight(february14,1838-october12,1914)
