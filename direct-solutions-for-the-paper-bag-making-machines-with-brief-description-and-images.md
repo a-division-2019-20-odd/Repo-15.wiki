@@ -13,6 +13,7 @@ there are numerous ways to make paper bags like by hand or with the help of mach
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/paper%20bag%20machine.jpeg?raw=true)          
 
  ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/paper%20w2.jpeg?raw=true)
+              Fig(9) and Fig(10) Automatic paper bag making machine
 
 as the name suggests these paper bag making machines are fully automatic and does not require  any  human attention
 
