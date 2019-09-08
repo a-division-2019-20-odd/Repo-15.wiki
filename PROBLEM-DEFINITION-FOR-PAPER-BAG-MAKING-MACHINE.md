@@ -85,11 +85,12 @@
 
 ### Establish functions
 1. The machine should sense the paper
+
 2.machine should be able to cut paper properly and precisely  
 3. The machine should be able to fold the paper 
 4. It should  be able to glue the paper at predefined areas
 5. the machine should produce beep sound after completion of bags
-6.
+6.machine should contain a separate section to hold the paper bags produced.
 |problem definition version 1.3|
 |-------------------------------|
 |we should design|
