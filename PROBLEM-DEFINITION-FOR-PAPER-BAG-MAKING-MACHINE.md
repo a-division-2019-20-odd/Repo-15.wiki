@@ -16,7 +16,7 @@
 |---|----|
 ||CUSTOMER|
 
-|Questions such as|Answer|Objectives|Function|constraint|
+|Questions such as|Answer|Objectives|constraint|functionality|
 |---------------------|---------------|----------|--------|---------|
 |1.should your machine be portable|Yes, It should be portable|yes|***|***| 
 |2.what kind of machine do you want  (automatic/manual)?|It should be automatic|yes|***|***|
