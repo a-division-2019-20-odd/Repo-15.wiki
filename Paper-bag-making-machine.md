@@ -1,5 +1,4 @@
 
-## project:-paper bag making machine
 ### team info
 |name|usn|email id|phone no|
 |--------------|----------------|-------------------------|------------|
