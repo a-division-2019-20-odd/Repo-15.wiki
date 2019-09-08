@@ -45,11 +45,11 @@
 
 |Sr.No|objectives|
 |-----|----------|
-|01|Machine should be Portable|
-|02|Machine should be Eco friendly|
-|03|Machine should be Lightweight|
-|04|Machine should be Automatic |
-|05|machine should be user friendly|
+|01|Machine should be automatic|
+|02|Machine should be non toxic|
+|03|Machine should be portable|
+|04|Machine should be user friendly |
+|05|machine should be light weight|
 
 ### Prioritize the identified design objectives
 |Objectives|Portable|Environmental friendly|Lightweight|Automatic|User friendly|total|
@@ -73,7 +73,7 @@
 
 ###  Constraints
 1. The dimension of the machine should be 2.5*2*2 feet in l*b*h
-2. The thickness of the paper should be as of 1mm
+2. The thickness of the paper should be as of 0.12mm
 3. The rate at which paper bags should be produced is 2 bags in 1 minute
 4. The cost of the machine should not exceed up to 3000 rs
 5. the dimension of the paper bag produced should be 10*10*2 cm 
