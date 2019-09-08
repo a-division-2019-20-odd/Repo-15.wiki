@@ -18,11 +18,11 @@
 
 |Questions such as|Answer|Objectives|Function|constraint|
 |---------------------|---------------|----------|--------|---------|
-|1.Is your machine should be portable?|Yes, It should be portable|yes|***|***| 
-|2.How should be your machine (automatic/manual)?|It should be automatic|yes|***|***|
+|1.should your machine be portable|Yes, It should be portable|yes|***|***| 
+|2.what kind of machine do you want  (automatic/manual)?|It should be automatic|yes|***|***|
 |3.What should be the cost of the machine?|Cost should not exceed 3000 rs|***|***|yes|
-|4.Is the machine should easy to carry?|Yes,it should be easy to carry|yes|***|***|
-|5.At what rate the paper bags should produce?|It should produce 2 bags in 1 minute|***|***|yes|
+|4
+|5.At what rate the paper bags should be produced by the machine?|It should produce 2 bags in 1 minute|***|***|yes|
 |6.What should be the power source supply to machine(electrical/battery)?|It should be electrical|***|yes|***|
 |7.How the user should be informed after completion of bags?|It should produce a beep sound|***|yes|***|
 |8.What should be dimension of the machine?|It should be 2.5^2^2 feet in L^b^h |***|***|yes|
