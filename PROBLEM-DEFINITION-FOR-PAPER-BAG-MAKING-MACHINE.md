@@ -69,7 +69,7 @@
 
 |Problem Definition Version 1.1|
 |-----------------------------|
-|We should design a paper bag machine which should be automatic,portable,user friendly,light weight and also environmental friendly|
+|design a paper bag making machine which should be fully automatic,user friendly,and should do no harm to environment and can be transported to anywhere with ease;I.e portable|
 
 ###  Constraints
 1. The dimension of the machine should be 2.5*2*2 feet in l*b*h
@@ -91,6 +91,7 @@
 4. It should  be able to glue the paper at predefined areas
 5. the machine should produce beep sound after completion of bags
 6.machine should contain a separate section to hold the paper bags produced.
+
 |problem definition version 1.3|
 |-------------------------------|
 |we should design|
