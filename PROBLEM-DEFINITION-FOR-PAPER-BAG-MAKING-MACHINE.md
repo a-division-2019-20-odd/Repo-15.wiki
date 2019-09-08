@@ -45,10 +45,10 @@
 
 |Sr.No|objectives|
 |-----|----------|
-|01|Machine should be automatic|
-|02|Machine should be non toxic|
-|03|Machine should be portable|
-|04|Machine should be user friendly |
+|01|Machine should be fully automatic|
+|02|it should be non toxic|
+|03|Machine should be user friendly|
+|04|Machine should be portable no|
 |05|machine should be light weight|
 
 ### Prioritize the identified design objectives
@@ -84,12 +84,12 @@
 |we should design a automatic,portable,user friendly and lightweight paper bag making machine which is 2.5^2^2 feet in l^b^h and should produce 2 paper bags in 1 minute and the paper bag of dimension 15^10^2 cm in l^b^h and the cost should not exceed the 3000 rs|
 
 ### Establish functions
-1. The machine should cut the paper for making shape of bag 
-2. The machine should fold the paper to form bag
-3. The machine should glue of paper for proper bag making
-4. The machine should sense the paper
+1. The machine should sense the paper
+2.machine should be able to cut paper properly and precisely  
+3. The machine should be able to fold the paper 
+4. It should  be able to glue the paper at predefined areas
 5. the machine should produce beep sound after completion of bags
-
+6.
 |problem definition version 1.3|
 |-------------------------------|
 |we should design|
