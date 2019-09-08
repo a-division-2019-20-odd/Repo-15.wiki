@@ -21,14 +21,14 @@
 |1.should your machine be portable|Yes, It should be portable|yes|***|***| 
 |2.what kind of machine do you want  (automatic/manual)?|It should be automatic|yes|***|***|
 |3.What should be the cost of the machine?|Cost should not exceed 3000 rs|***|***|yes|
-|4
+|4.which enterprice is the machine being used for?|small scale industrie|yes|***|***|
 |5.At what rate the paper bags should be produced by the machine?|It should produce 2 bags in 1 minute|***|***|yes|
 |6.What kind of power supply,do you want your machine to have (electrical/battery/solar)?|It should be electrical|***|yes|***|
 |7.How the user should be informed upon completion of the task|It should produce a beep sound|***|yes|***|
 |8.What should be dimension of the machine?|It should be 2.5*2*2 feet in L*b*h |***|***|yes|
 |9
 |10.what should be the dimension of the paper bag?|It should be 10^10^2 cm in l^b^h|***|***|yes|
-|11.
+|11.should the machine be non-toxic|yes,it shoud be non-toxic|yes|***|***|
 |12.
 |13.what should be the shape of the bag?|it should be rectangular in shape|***|***|yes|
 |14.
