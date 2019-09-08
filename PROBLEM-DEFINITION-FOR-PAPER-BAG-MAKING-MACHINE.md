@@ -41,7 +41,7 @@
 |4.||
 |5.||
  
-### 1.Identify Client's objectives
+### 1. Client's objectives
 
 |Sr.No|objectives|
 |-----|----------|
@@ -71,12 +71,13 @@
 |-----------------------------|
 |We should design a paper bag machine which should be automatic,portable,user friendly,light weight and also environmental friendly|
 
-### Identify Constraints
-1. The dimension of the machine should be 2.5^2^2 feet in l^b^h
-2. The thickness of the paper should be as of 100 gsm
+###  Constraints
+1. The dimension of the machine should be 2.5*2*2 feet in l*b*h
+2. The thickness of the paper should be as of 1mm
 3. The rate at which paper bags should be produced is 2 bags in 1 minute
 4. The cost of the machine should not exceed up to 3000 rs
-5. the dimension of the paper bag produced should be 10^10^2 cm in l^b^h
+5. the dimension of the paper bag produced should be 10*10*2 cm 
+6.  life of the machine should be 5 years 
 
 |Problem Definition Version 1.2|
 |------------------------------|
