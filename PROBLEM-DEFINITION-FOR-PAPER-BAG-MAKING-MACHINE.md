@@ -34,8 +34,8 @@
 |14.How the paper should be identified by the machine?|It should sense the paper using sensor|***|***|yes|
 |15.How the paper bags should store in the machine?|they should store in separate compartment in machine|***|***|yes|
 |16.Do you want a malfunction  safety system?|yes|***|***|yes|
-|17.When do you except the machine to be delivered?||***|yes|***|
-|18.How much long the machine should run,once its full charged?||***|yes|***|
+|17.When do you except the machine to be delivered?|It should deliver within 3 months.|***|yes|***|
+|18.How long the machine should run,once its full charged?|6 hours.|***|yes|***|
 
 |Observation and from Lit.Survey|requirements|
 |-----------------------------|---------|
