@@ -7,7 +7,7 @@
 |sanketh| 01fe19bme015|01fe19bme015@kletech.ac.in|9731810880|
 |Ravi bandivaddar|01fe19bcv023|01fe19bcv023@kletech.ac.in|8861656748|
 
-## # Aims and Objectives
+##  Aims and Objectives
 Aim:- to gather information about the existing solution to the paper bag making machines & components used in it.
 
 Objectives:
@@ -108,6 +108,11 @@ The Paper pulling mechanism is use to pull the paper from the paper roll and by 
 passes to the folding mechanism where the paper is fold from one side and further passes to gluing mechanism 
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and 
 punching on the top side of the bag.
+
+
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/semi-automatic-paper-bag-making-machine-250x250.jpg?raw=true)
+
+as the name suggests it is not fully automatic,and requires human attention to function.the mechanism of the machine is identical to the fully automatic paper bag making machine,but requires human attention for some of the functions like folding,gluing of the paper
 
 
 
