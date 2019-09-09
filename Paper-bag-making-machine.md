@@ -109,6 +109,7 @@ passes to the folding mechanism where the paper is fold from one side and furthe
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and 
 punching on the top side of the bag.
 
+## semiautomatic paper bag making machine
 
 ![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/semi-automatic-paper-bag-making-machine-250x250.jpg?raw=true)
 
