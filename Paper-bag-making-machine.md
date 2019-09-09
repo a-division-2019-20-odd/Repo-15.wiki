@@ -82,6 +82,35 @@ the brief functioning of the machine can be summarized into 5 steps they are:-
 
 
 ### 2)diy paper bag making machine
+
+COMPONENTS
+The project model is designed to low cost semi-automatic paper bag making machine. The major 
+components of the machine are as follows:-
+1. AC motor
+2. Pedestal bearing
+3. Pulley
+4. Gear
+5. Folding SS arm’s
+6. Glue solenoidsor roller 
+7. Pneumatic cylinder
+8. Body frame 
+9. Conveyor belt 
+10. Controller circuit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Cost Analysis 
 |**Sr.no**|**Components**|**Quantity**|**Cost(in inr)**|
 |-------|--------------------------|---------------|----------------|
