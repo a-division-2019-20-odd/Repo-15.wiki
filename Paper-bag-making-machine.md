@@ -45,7 +45,6 @@ SL.NO|COMPONENTS OR PARTS|MECHANISMS|WEBSITES|
 4|Conveyor belt|To carry Materials|www.ultimationic.com|
 5|Gluer machine|fixes paper using glue|www.papercovermakingmachine.com|
 6|Cutting machine|cuts the paper|www.papercovermakingmachine.com|
-
 7|Pneumatic Cylinder|forces a piston to move in desired direction||
 8|Dc motor|to control the rotaton|motiondynamics.com.au|
 
