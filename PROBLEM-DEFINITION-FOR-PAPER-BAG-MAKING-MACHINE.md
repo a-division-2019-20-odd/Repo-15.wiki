@@ -39,10 +39,9 @@
 
 |Observation and from Lit.Survey|requirements|
 |-----------------------------|---------|
-|1.Based on the cost of the machine in the market.|The machine should not exceed 3000 rs.|
-|2.Based on the dimension of the paper bag be.|10X10X2 cm in lXbXh.|
-|3.Based on the dimension of the machine which should be easily portable.|2.5X2X2 feet in lXbXh.|
-|4.Based on the working of the machine.|the machine should be automatic and easy to use.|
+|1.DIY paper bag making machine cost.|The machine should not exceed 3000 rs.|
+|2. the dimension of the paper bags used generally.|10X10X2 cm in lXbXh.|
+|3.thickness of the generally used paper bags|0.12mm
 
 ### 1. Client's objectives
 
