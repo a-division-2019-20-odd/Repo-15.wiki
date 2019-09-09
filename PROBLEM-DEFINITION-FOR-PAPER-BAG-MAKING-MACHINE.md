@@ -26,7 +26,7 @@
 |6.What kind of power supply,do you want your machine to have (electrical/battery/solar)?|It should be electrical|***|yes|***|
 |7.How the user should be informed upon completion of the task|It should produce a beep sound|***|***|yes|
 |8.What should be dimension of the machine?|It should be 2.5X2X2 feet in LXbXh |***|yes|***|
-|9.What should be the thickness of the paper bags produced by the machine?|1mm thickness|***|yes|***|
+|9.What should be the thickness of the paper bags produced by the machine?|0.12mm thickness|***|yes|***|
 |10.What should be the dimension of the paper bags produced by the machine?|It should be 10X10X2 cm in lXbXh|***|yes|***|
 |11.Should the machine be non-toxic|yes,it should be non-toxic?|yes|***|***|
 |12.How do you want the machine to take input?|A touchscreen/keyboard?|***|***|yes|
@@ -35,7 +35,7 @@
 |15.How the paper bags should store in the machine?|they should store in separate compartment in machine|***|***|yes|
 |16.Do you want a malfunction  safety system?|yes|***|***|yes|
 |17.When do you expect the machine to be delivered?|It should deliver within 3 months.|***|yes|***|
-|18.How long the machine should run,once its full charged?|6 hours.|***|yes|***|
+|18.How long the machine should run,once its full charged?|3 hours.|***|yes|***|
 
 |Observation and from Lit.Survey|requirements|
 |-----------------------------|---------|
