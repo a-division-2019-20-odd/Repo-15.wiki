@@ -82,10 +82,15 @@ the brief functioning of the machine can be summarized into 5 steps they are:-
 
 
 ### 2)diy paper bag making machine
+![](https://github.com/a-division-2019-20-odd/Repo-15/blob/master/WhatsApp%20Image%202019-09-05%20at%208.31.56%20AM%20(2).jpeg?raw=true)
 
-COMPONENTS
+
+
+COMPONENTS used:-
+
 The project model is designed to low cost semi-automatic paper bag making machine. The major 
 components of the machine are as follows:-
+
 1. AC motor
 2. Pedestal bearing
 3. Pulley
@@ -97,7 +102,8 @@ components of the machine are as follows:-
 9. Conveyor belt 
 10. Controller circuit
 
-MECHANISM 
+MECHANISM:-
+ 
 The Paper pulling mechanism is use to pull the paper from the paper roll and by pulling it through the rollers it 
 passes to the folding mechanism where the paper is fold from one side and further passes to gluing mechanism 
 where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and 
