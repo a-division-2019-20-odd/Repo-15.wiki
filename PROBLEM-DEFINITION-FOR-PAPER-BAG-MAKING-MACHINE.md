@@ -71,7 +71,7 @@
 
 |Problem Definition Version 1.1|
 |-----------------------------|
-|design a paper bag making machine which is fully automatic,easy to use ,and should do no harm to environment and can be transported to anywhere with ease;i.e portable.|
+|Design a paper bag making machine which is fully automatic,easy to use ,and should do no harm to environment and can be transported to anywhere with ease;i.e portable.|
 
 ###  Constraints
 1. The dimension of the machine should be 2.5X2X2 feet in lXbXh.
@@ -83,7 +83,7 @@
 
 |Problem Definition Version 1.2|
 |------------------------------|
-| design a  fully automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min  and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the  machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have the shelf life of minimum of 5years.|
+| Design a  fully automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min  and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the  machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have the shelf life of minimum of 5years.|
 
 ### Establish functions
 1. The machine should sense the paper.
@@ -95,5 +95,5 @@
 
 |problem definition version 1.3|
 |-------------------------------|
-| design a fully automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and paper bag of dimension 15X10X2 cm in lXbXh and the cost of the machine should not exceed 3000rs and the machine should have minimum of 5 years life,should be able to do the functions of sensing the paper also the machine should able to cut the paper properly, fold the paper,glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound. finally all the paper bags produced should be store in a separate compartment.|
+| Design a fully automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and paper bag of dimension 15X10X2 cm in lXbXh and the cost of the machine should not exceed 3000rs and the machine should have minimum of 5 years life,should be able to do the functions of sensing the paper also the machine should able to cut the paper properly, fold the paper,glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound. finally all the paper bags produced should be store in a separate compartment.|
 
