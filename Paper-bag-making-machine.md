@@ -97,7 +97,11 @@ components of the machine are as follows:-
 9. Conveyor belt 
 10. Controller circuit
 
-
+MECHANISM 
+The Paper pulling mechanism is use to pull the paper from the paper roll and by pulling it through the rollers it 
+passes to the folding mechanism where the paper is fold from one side and further passes to gluing mechanism 
+where the one sided open fold is pasted with the help of glue. After gluing the cutting operation is carried out and 
+punching on the top side of the bag.
 
 
 
