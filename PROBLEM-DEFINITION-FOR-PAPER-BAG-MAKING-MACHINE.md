@@ -71,7 +71,7 @@
 
 |Problem Definition Version 1.1|
 |-----------------------------|
-|We should design a paper bag making machine which should be fully automatic,easy to use for user,and should do no harm to environment and can be transported to anywhere with ease;I.e portable.|
+|design a paper bag making machine which is fully automatic,easy to use ,and should do no harm to environment and can be transported to anywhere with ease;I.e portable.|
 
 ###  Constraints
 1. The dimension of the machine should be 2.5X2X2 feet in lXbXh.
@@ -83,7 +83,7 @@
 
 |Problem Definition Version 1.2|
 |------------------------------|
-|We should design a automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags in 1 minute and the paper bag of dimension 15X10X2 cm in l^b^h and the cost should not exceed the 3000 rs.|
+| design a automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags in 1 minute and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the month machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have shelf life of minimum of 5years.|
 
 ### Establish functions
 1. The machine should sense the paper.
