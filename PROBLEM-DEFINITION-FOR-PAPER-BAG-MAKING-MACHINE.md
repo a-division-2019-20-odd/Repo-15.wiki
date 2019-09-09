@@ -43,7 +43,7 @@
 |2. the dimension of the paper bags used generally.|10X10X2 cm in lXbXh.|
 |3.thickness of the generally used paper bags|0.12mm
 
-### 1. Client's objectives
+### 1.objectives
 
 |Sr.No|objectives|
 |-----|----------|
