@@ -83,7 +83,7 @@
 
 |Problem Definition Version 1.2|
 |------------------------------|
-| design a automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the  machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have shelf life of minimum of 5years.|
+| design a  fully automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min  and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the  machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have the shelf life of minimum of 5years.|
 
 ### Establish functions
 1. The machine should sense the paper.
@@ -95,5 +95,5 @@
 
 |problem definition version 1.3|
 |-------------------------------|
-|We should design a automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and paper bag of dimension 15X10X2 cm in lXbXh and the cost of the machine should not exceed 3000rs and the machine should have minimum of 5 years life,should be able to do the functions of sensing the paper also the machine should able to cut the paper properly, fold the paper,glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound lastly all the paper bags should store in a separate compartment.|
+| design a fully automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and paper bag of dimension 15X10X2 cm in lXbXh and the cost of the machine should not exceed 3000rs and the machine should have minimum of 5 years life,should be able to do the functions of sensing the paper also the machine should able to cut the paper properly, fold the paper,glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound. finally all the paper bags produced should be store in a separate compartment.|
 
