@@ -95,5 +95,5 @@
 
 |problem definition version 1.3|
 |-------------------------------|
-|We should design a automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags in a minute and paper bag of dimension 15X10X2 cm in lXbXh and the cost should not exceed 3000rs and the machine should have the function of sensing the paper also the machine should able to cut the paper properly, then the machine should able to fold the paper also the machine should able to glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound lastly all the paper bags should store in a separate compartment.|
+|We should design a automatic,Non toxic,user friendly,lightweight and portable paper bag machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and paper bag of dimension 15X10X2 cm in lXbXh and the cost of the machine should not exceed 3000rs and the machine should have minimum of 5 years life,should be able to do the functions of sensing the paper also the machine should able to cut the paper properly, fold the paper,glue the paper at predefined areas, then after the completion of paper bags the machine should produce beep sound lastly all the paper bags should store in a separate compartment.|
 
