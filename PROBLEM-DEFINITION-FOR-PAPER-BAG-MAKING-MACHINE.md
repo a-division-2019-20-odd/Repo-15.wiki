@@ -53,7 +53,7 @@
 |04|Machine should be portable. |
 |05|Machine should be light weight.|
 
-### Prioritize the identified design objectives
+### Pair wise comparison chart(PCC)
 |Objectives|Automatic|portable|Non-toxic|lightweight|User-friendly|total|
 |---------|-------|------------|-------|-------|-------|------|
 |**Automatic**|******|1|1|1|1|4|
