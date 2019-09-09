@@ -34,7 +34,7 @@
 |14.How the paper should be identified by the machine?|It should sense the paper using sensor|***|***|yes|
 |15.How the paper bags should store in the machine?|they should store in separate compartment in machine|***|***|yes|
 |16.Do you want a malfunction  safety system?|yes|***|***|yes|
-|17.When do you except the machine to be delivered?|It should deliver within 3 months.|***|yes|***|
+|17.When do you expect the machine to be delivered?|It should deliver within 3 months.|***|yes|***|
 |18.How long the machine should run,once its full charged?|6 hours.|***|yes|***|
 
 |Observation and from Lit.Survey|requirements|
@@ -71,7 +71,7 @@
 
 |Problem Definition Version 1.1|
 |-----------------------------|
-|design a paper bag making machine which is fully automatic,easy to use ,and should do no harm to environment and can be transported to anywhere with ease;I.e portable.|
+|design a paper bag making machine which is fully automatic,easy to use ,and should do no harm to environment and can be transported to anywhere with ease;i.e portable.|
 
 ###  Constraints
 1. The dimension of the machine should be 2.5X2X2 feet in lXbXh.
@@ -83,7 +83,7 @@
 
 |Problem Definition Version 1.2|
 |------------------------------|
-| design a automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags in 1 minute and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the month machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have shelf life of minimum of 5years.|
+| design a automatic,Non toxic,user friendly,lightweight and portable paper bag making machine which is 2.5X2X2 feet in lXbXh and should produce 2 paper bags/min of thickness 0.12mm and the paper bag of dimension 15X10X2 cm in lxbxh and the cost of the  machine should not exceed 3000 rs and should produce paper bags of thickness 0.12mm and should have shelf life of minimum of 5years.|
 
 ### Establish functions
 1. The machine should sense the paper.
