@@ -4,7 +4,7 @@
 |----------|----------|
 ||Veeresh odisumath|
 ||Vishwanath S|
-||Ravi Bandivadda|
+||Anusha M Patil|
 ||Sanketh Kuvalkar|
  
  
