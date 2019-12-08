@@ -30,7 +30,7 @@ F=0+mg(sin90+1.05xcos0)
 
 F=0.1+(1+1.05)
 
-TL=F x D/2 x
+TL=F x D/2 x n
 
 =2.005 x 3 cm/2 x 0.09
 
