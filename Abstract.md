@@ -8,4 +8,5 @@ Produce the paper bags of dimensions 20x15cm and it is portable,efficient,lieght
 
 **Future scope of the project**:-the main source of paper we use to make paper bags is waste papers,so the waste papers are getting converted into useful paper bags thus converting waste material into useful product.and probably saving thousands of trees which could have been cut down to produce paper bags.
 
-And the paper bags that we produce can be used in medical store,small grocery shops,and in electrical appliance stores etc.,by providing them with our paper bag making machine 
+And the paper bags that we produce can be used in medical store,small grocery shops,and in electrical appliance stores etc.,by using  our paper bag making machine they can produce paper bags by using waste papers
+with very less power supply.
